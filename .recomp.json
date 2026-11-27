@@ -1,4 +1,5 @@
 {
+  "$schema": "https://recomp.fyi/schema/v1.json",
   "game": "Solomon's Key 2 / Fire 'n Ice",
   "system": "NES",
   "type": "port",
